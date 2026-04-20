@@ -1,5 +1,5 @@
 {
-  "name": "brainstorm",
+  "name": "@iflow-mcp/theodorstorm-brainstorm",
   "version": "1.1.0",
   "description": "MCP server enabling multi-agent collaboration and coordination",
   "type": "module",
@@ -28,5 +28,8 @@
   "devDependencies": {
     "@types/node": "^22.0.0",
     "typescript": "^5.6.0"
+  },
+  "bin": {
+    "iflow-mcp_theodorstorm-brainstorm": "dist/src/index.js"
   }
 }
